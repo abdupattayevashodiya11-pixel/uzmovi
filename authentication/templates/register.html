@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="w-[620px] h-[665px] rounded-[20px] mx-auto mt-[40px] border-[1px] border-blue-200/50 flex  justify-center bg-[#111823]">
+    <div style="box-shadow: -1px 0px 39px 10px rgba(0,0,0,0.75);
+-webkit-box-shadow: -1px 0px 39px 10px rgba(0,0,0,0.75);
+-moz-box-shadow: -1px 0px 39px 10px rgba(0,0,0,0.75);" class="w-[400px] h-[549px] rounded-[20px] bg-[#111823] mt-[90px] border-[1px] border-blue-200/50">
+<h1 class="text-[26px] font-bold text-[#a5bbdc] ml-[90px] mt-[50px]">Ro'yxatdan o'tish</h1>
+
+
+<form  method="post">
+    {% csrf_token %}
+    <div class="w-[302px] ml-[50px] h-[375px]">
+    <div class="w-[302px] h-[41px] mt-[10px] flex ">
+    <div class="w-[40px] h-[41px] flex items-center justify-center border-[1px] border-green-200/50 rounded-[3px]">
+        <i class="fa-solid fa-envelope" style="color: rgb(80, 212, 131);"></i>
+    </div>
+    <input class="w-[263px] h-[40px] rounded-[10px] p-[10px]  border-[1px] border-white/30 ml-[-2px] bg-[#1A222D]" type="email" placeholder="email manzil" required name="email manzil">
+
+
+
+
+
+</div>
+
+    <div class="w-[302px] h-[41px] mt-[10px] flex ">
+    <div class="w-[40px] h-[41px] flex items-center justify-center border-[1px] border-green-200/50 rounded-[3px]">
+        <i class="fa-solid fa-user" style="color: rgb(80, 212, 131);"></i>
+    </div>
+    <input class="w-[263px] h-[40px] rounded-[10px] p-[10px]  border-[1px] border-white/30 ml-[-2px] bg-[#1A222D]" type="text" placeholder="username" required name="username">
+
+
+
+
+
+</div>
+
+    <div class="w-[302px] h-[41px] mt-[10px] flex ">
+    <div class="w-[40px] h-[41px] flex items-center justify-center border-[1px] border-green-200/50 rounded-[3px]">
+        <i class="fa-solid fa-key" style="color: rgb(80, 212, 131);"></i>
+    </div>
+    <input  class="w-[263px] h-[40px] rounded-[10px] p-[10px]  border-[1px] border-white/30 ml-[-2px] bg-[#1A222D]" type="password" placeholder="password" required name="password">
+
+
+
+
+
+</div>
+
+
+    <div class="w-[302px] h-[41px] mt-[10px] flex ">
+    <div class="w-[40px] h-[41px] flex items-center justify-center border-[1px] border-green-200/50 rounded-[3px]">
+        <i class="fa-solid fa-gavel" style="color: rgb(80, 212, 131
+        );"></i>
+    </div>
+  
+    <input class="w-[263px] h-[40px] rounded-[10px] p-[10px]  border-[1px] border-white/30 ml-[-2px] bg-[#1A222D]" type="password" placeholder="confirm_password" required name="confirm_password">
+
+
+
+
+</div>
+<div class="flex items-center gap-[7px] ml-[45px] mt-[12px]">
+    <input type="checkbox" class="w-[13px] h-[13px] accent-[#8bc34a] ">
+
+    <label class="text-[14px] italic text-white ">
+        foydalanish shartlariga roziman!
+    </label>
+</div>
+<a href="{% url 'home' %}">
+    <button class="w-[302px] h-[44px] mt-[10px] flex items-center justify-center bg-[#8bc34a] rounded-[10px] text-black text-[14px] uppercase font-bold" type="submit">Davom etish</button>
+
+</a>
+
+<h1 class="text-[14px]text-white ml-[15px] mt-[20px]">Allaqachon ochilgan akauntingiz mavjudmi? </h1>
+
+<div class="w-[325px] flex items-center justify-center gap-[5px] mt-[18px] mb-[18px]">
+
+    <div class="flex-1 flex flex-col gap-[3px]">
+        <div class="w-[300px] h-[1px] bg-[#46515F]"></div>
+        <div class="w-[300px] h-[1px] bg-[#46515F]"></div>
+    </div>
+
+    <div class="bg-[#1A222D] px-[10px] ml-[-15px] absolute py-[3px] rounded-[5px]">
+        <span class="text-[14px] font-bold text-[#AAB3C0]">
+            YOKI
+        </span>
+    </div>
+
+
+
+</div>
+<div class="w-[322px] h-[44px] flex gap-[20px]">
+    <div class="w-[141px] h-[44px] rounded-[10px] gap-[4px] flex items-center justify-center bg-[#4285f4]">
+        <i class="fa-brands fa-glide-g text-white"></i>
+        <a class="text-white font-bold  text-[12px]" href="">GOOGLE</a>
+    </div>
+        <div class="w-[141px] h-[44px] rounded-[10px] gap-[4px] flex items-center justify-center bg-[#2aabee]">
+  <i class="fa-solid fa-paper-plane text-white"></i>
+        <a class="text-white font-bold  text-[12px]" href="">TELEGRAM</a>
+    </div>
+</div>
+    </div>
+
+</form>
+</div>
+</div>
+
+{% endblock %}
